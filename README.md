@@ -148,7 +148,7 @@ Have a problem, suggestion, bug report, or contribution?
 
 Contact Albion Corporation:
 
-📧 Email: HaqifMarkola.gmail.com
+📧 Email: HaqifMarkola@gmail.com
 
 We welcome:
 - Bug reports
