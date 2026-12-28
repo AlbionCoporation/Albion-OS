@@ -141,3 +141,22 @@ Open an issue and include:
 - whether you tested on a real computer or in a virtual one.
 
 Report security problems privately before publishing details.
+
+## Support & Contributions
+
+Have a problem, suggestion, bug report, or contribution?
+
+Contact Albion Corporation:
+
+📧 Email: HaqifMarkola.gmail.com
+
+We welcome:
+- Bug reports
+- ISO contributions
+- HTML/CSS/JavaScript improvements
+- Feature suggestions
+- Community forks
+
+All submissions are reviewed before being accepted or released.
+
+Thank you for supporting Albion OS!
